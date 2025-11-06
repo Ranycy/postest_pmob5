@@ -1,0 +1,66 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="8dp"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/bg_post"
+    android:elevation="3dp"
+    android:clipToOutline="true"
+    android:padding="10dp">
+
+    <!-- Bagian atas: profil + nama + titik 3 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingBottom="8dp">
+
+        <ImageView
+            android:id="@+id/profileImage"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/p1"
+            android:scaleType="centerCrop"
+            android:background="@drawable/circle_bg"
+            android:clipToOutline="true"
+            android:layout_marginEnd="10dp"/>
+
+        <TextView
+            android:id="@+id/postUsername"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="username"
+            android:textStyle="bold"
+            android:textColor="@color/bblue"
+            android:textSize="15sp"
+            android:layout_weight="1"/>
+
+        <ImageView
+            android:id="@+id/optionMenu"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/baseline_more_vert_24"
+            android:tint="@color/bblue" />
+    </LinearLayout>
+
+    <!-- Gambar postingan -->
+    <ImageView
+        android:id="@+id/postImage"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/p2"
+        android:background="@color/vsblue" />
+
+    <!-- Caption -->
+    <TextView
+        android:id="@+id/postCaption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="caption postingan..."
+        android:textColor="@color/black"
+        android:layout_marginTop="6dp" />
+</LinearLayout>
